@@ -6,4 +6,4 @@ I'm a Full-Stack Engineer with experienced in architecting, desgning and impleme
 
 With over 13+ years of experience, my primary stack includes React, TypeScript, NodeJS, Javascript, React Native. Sometimes I write Python & getting super interested in Rust and CLI apps.
 
-I consider myself a problem-solver enables me to be quick learner and lean execution to requirements, I bring the same level of dedication and commitment to every project I work on.
+I’ve always defined myself as a problem-solver. This mindset enables me to learn quickly and execute efficiently, ensuring that requirements are met with precision. I bring that same depth of dedication to everything I do.
